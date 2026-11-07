@@ -16,8 +16,8 @@ const integ = (items: { name: string; detail: string }[]) => list(items.map((i) 
 export function contactLine(): string {
   const { email } = siteConfig.contact;
   return email
-    ? `Escribe a ${email} o cuéntanos qué necesitas en ${absoluteUrl('/#auditoria')}.`
-    : `Consulta mediante el formulario de ${absoluteUrl('/#auditoria')} (el formulario aún no está activo y el email de contacto está pendiente de publicar).`;
+    ? `Escribe a ${email} o cuéntanos qué necesitas en ${absoluteUrl('/#contacto')}.`
+    : `Consulta mediante el formulario de ${absoluteUrl('/#contacto')} (el formulario aún no está activo y el email de contacto está pendiente de publicar).`;
 }
 
 export function homeMarkdown(): string {

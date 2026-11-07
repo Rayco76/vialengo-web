@@ -1,25 +1,25 @@
 ---
 import Icon from './Icon.astro';
-import { homeServices } from '../content/solutions';
+import { solutions } from '../content/solutions';
 import { href } from '../lib/url';
 ---
-<section class="section solutions-section" id="soluciones" aria-labelledby="solutions-title"><div class="container">
-  <p class="eyebrow">De qué nos encargamos</p>
-  <h2 id="solutions-title">La parte digital tiene muchas piezas.<br />Te ayudamos a que encajen y funcionen.</h2>
-  <p class="section-intro">Llevar un negocio ya ocupa el día. Desde crear o actualizar tu web hasta gestionar tus redes sociales y automatizar la atención por WhatsApp. Definimos contigo qué necesita tu negocio, lo ponemos en marcha y seguimos a tu lado para mantenerlo al día.</p>
+<section class="section solutions-section" id="servicios" aria-labelledby="solutions-title"><div class="container">
+  <p class="eyebrow">Servicios</p>
+  <h2 id="solutions-title">La parte digital tiene muchas piezas.<br />Te ayudamos a que encajen.</h2>
+  <p class="section-intro">Definimos contigo qué necesita tu negocio, lo ponemos en marcha y lo mantenemos al día.</p>
   <ul class="service-list">
-    {homeServices.map((s) => (
+    {solutions.map((s) => (
       <li>
         <div class="service-visual">
           {s.image ? <img src={href(s.image)} alt="" width="320" height="320" loading="lazy" decoding="async" /> : <Icon name={s.icon} size={40} />}
         </div>
         <div>
           <h3>{s.title}</h3>
-          <p>{s.text}</p>
-          <a href={href(`/services/#${s.link}`)} aria-label={`Más información sobre ${s.title}`}>Más información <Icon name="ArrowRight" size={15} /></a>
+          <p>{s.short}</p>
+          <a href={href(`/services/#${s.id}`)} aria-label={`Más información sobre ${s.title}`}>Más información <Icon name="ArrowRight" size={15} /></a>
         </div>
       </li>
     ))}
   </ul>
-  <a class="button section-cta" data-track-cta href="#auditoria"><span>Pide tu presupuesto<span class="cta-extra"> personalizado</span></span> <Icon name="ArrowRight" size={17} /></a>
+  <a class="button section-cta" data-track-cta href="#contacto"><span>Pide tu presupuesto<span class="cta-extra"> personalizado</span></span> <Icon name="ArrowRight" size={17} /></a>
 </div></section>

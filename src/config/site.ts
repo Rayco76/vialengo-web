@@ -12,6 +12,8 @@ const origin = String(env.PUBLIC_SITE_URL || 'https://vialengo.com').replace(/\/
 
 export const siteConfig = {
   name: 'Vialengo',
+  /** Subtítulo bajo el logo: qué hace Vialengo, en pocas palabras. */
+  headerTagline: 'Servicios digitales para negocios locales',
   tagline: 'Nos encargamos de la parte digital de tu negocio',
   description:
     'Vialengo se encarga de la parte digital de tu negocio: web, redes sociales, Google Business, reseñas, WhatsApp y citas. Un servicio cercano, con mantenimiento y soluciones a medida.',
@@ -71,9 +73,9 @@ export function getFormMode(): FormMode {
 }
 
 export const navLinks = [
-  { label: 'Servicios', path: '/services/' },
-  { label: 'Cómo trabajamos', path: '/#como-funciona' },
-  { label: 'Quién está detrás', path: '/#sobre-vialengo' },
-  { label: 'Casos', path: '/cases/' },
+  // Cada enlace lleva a la sección de la portada con la misma etiqueta.
+  { label: 'Servicios', path: '/#servicios' },
+  { label: 'A medida', path: '/#a-medida' },
+  { label: 'Cómo trabajamos', path: '/#como-trabajamos' },
   { label: 'FAQ', path: '/#faq' },
 ] as const;

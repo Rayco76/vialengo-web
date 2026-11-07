@@ -7,7 +7,7 @@ import { integrations } from '../../content/integrations';
 import { processSteps } from '../../content/process';
 import { serviceNodes } from '../../lib/jsonld';
 
-const description = 'Servicios de Vialengo: creación y mantenimiento web, redes sociales, Google Business y reputación, WhatsApp, citas y soluciones digitales a medida para negocios locales.';
+const description = 'Servicios de Vialengo para negocios locales: diseño y actualización web, gestión de redes sociales, Google Business Profile y chatbots y automatización por WhatsApp.';
 const groups = [
   ['Disponibles', integrations.available],
   ['Dependen del software del negocio', integrations.dependent],
@@ -16,7 +16,7 @@ const groups = [
 ---
 <BaseLayout title="Servicios" description={description} path="/services/" markdown="/services.md" schemaType="CollectionPage" jsonLd={serviceNodes()}>
   <main id="contenido">
-    <PageHeader eyebrow="Servicios" title="Nos ocupamos de tu parte digital." intro="Puedes empezar por tu web, tus redes o lo que más tiempo te esté quitando. Acordamos qué hacemos, cómo lo mantenemos y qué necesita tu revisión." />
+    <PageHeader eyebrow="Servicios" title="Lo que podemos hacer" highlight="por tu negocio." intro="Elige un servicio o combina varios. Te preparamos un presupuesto personalizado y sin compromiso." />
 
     <div class="container service-index">
       <nav aria-label="Servicios"><ul>{solutions.map((s) => <li><a href={`#${s.id}`}>{s.title}</a></li>)}</ul></nav>

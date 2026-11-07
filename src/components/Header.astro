@@ -8,11 +8,12 @@ const isCurrent = (path: string) => !path.includes('#') && href(path) === curren
   <div class="container header-inner">
     <a class="brand" href={href('/')} aria-label={`${siteConfig.name}, inicio`}>
       <img src={href('/brand/vialengo-logo.svg')} alt="" width="116" height="30" />
+      <span class="brand-tagline">{siteConfig.headerTagline}</span>
     </a>
     <nav aria-label="Principal">
       {navLinks.map((link) => <a href={href(link.path)} aria-current={isCurrent(link.path) ? 'page' : undefined}>{link.label}</a>)}
     </nav>
-    <a class="button button-small" data-track-cta href={href('/#auditoria')}><span>Pide tu presupuesto<span class="cta-extra"> personalizado</span></span></a>
+    <a class="button button-small" data-track-cta href={href('/#contacto')}><span>Pide tu presupuesto<span class="cta-extra"> personalizado</span></span></a>
     <details class="mobile-menu">
       <summary><span class="sr-only">Abrir menú</span><span aria-hidden="true">☰</span></summary>
       <nav aria-label="Principal móvil">
@@ -28,4 +29,26 @@ const isCurrent = (path: string) => !path.includes('#') && href(path) === curren
       if ((event.target as HTMLElement).closest('a')) menu.open = false;
     });
   });
+
+  // En la portada, marca en el menú la sección que se está viendo.
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.site-header nav a[href*="#"]')];
+  const targets = links
+    .map((link) => ({ link, section: document.getElementById(link.hash.slice(1)) }))
+    .filter((t): t is { link: HTMLAnchorElement; section: HTMLElement } => t.section !== null);
+  if (targets.length) {
+    const update = () => {
+      const line = innerHeight * 0.35;
+      let active: string | null = null;
+      for (const { section } of targets) {
+        const r = section.getBoundingClientRect();
+        if (r.top <= line && r.bottom > line) active = section.id;
+      }
+      // Al final de la página, la última sección no llega a la línea: se marca igualmente.
+      const last = targets[targets.length - 1].section;
+      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4 && last.getBoundingClientRect().top < innerHeight) active = last.id;
+      links.forEach((link) => link.classList.toggle('is-active', link.hash.slice(1) === active));
+    };
+    addEventListener('scroll', update, { passive: true });
+    update();
+  }
 </script>

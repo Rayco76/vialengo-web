@@ -4,16 +4,13 @@ import Hero from '../components/Hero.astro';
 import Solutions from '../components/Solutions.astro';
 import Personalization from '../components/Personalization.astro';
 import HowItWorks from '../components/HowItWorks.astro';
-import AboutSection from '../components/AboutSection.astro';
 import AuditCTA from '../components/AuditCTA.astro';
 import ProductPreview from '../components/ProductPreview.astro';
-import CaseStudy from '../components/CaseStudy.astro';
-import { featuredCase } from '../content/cases';
 import QuoteBand from '../components/QuoteBand.astro';
 import FAQ from '../components/FAQ.astro';
 ---
 <BaseLayout path="/" markdown="/index.md">
-  <main id="contenido"><Hero /><Solutions /><Personalization /><HowItWorks /><QuoteBand /><ProductPreview />{featuredCase.metrics.length > 0 && <CaseStudy />}<AboutSection /><AuditCTA /><FAQ /></main>
+  <main id="contenido"><Hero /><Solutions /><Personalization /><HowItWorks /><QuoteBand /><ProductPreview /><AuditCTA /><FAQ /></main>
   <script>
     import { trackEvent } from '../lib/analytics';
     trackEvent('page_view');
