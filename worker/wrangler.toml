@@ -9,8 +9,8 @@ workers_dev = true
 ALLOWED_ORIGINS = "https://vialengo.com,https://www.vialengo.com"
 # Buzón que recibe las consultas.
 TO_EMAIL = "hola@vialengo.com"
-# Remitente: subdominio autenticado en Brevo (avisos.vialengo.com). No necesita buzón.
-SENDER_EMAIL = "web@avisos.vialengo.com"
+# Remitente: dirección de vialengo.com, dominio autenticado en Brevo (DKIM en la raíz).
+SENDER_EMAIL = "hola@vialengo.com"
 SENDER_NAME = "Web Vialengo"
 
 # Secretos (no van en este archivo):

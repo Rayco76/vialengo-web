@@ -42,7 +42,10 @@ export default {
     const field = (key) => String(form.get(key) ?? '').trim();
 
     // Trampa anti-spam: si un bot rellena el campo oculto, fingimos éxito y no enviamos nada.
-    if (field('_gotcha')) return reply(200, { ok: true });
+    if (field('_gotcha')) {
+      console.log('honeypot_triggered');
+      return reply(200, { ok: true });
+    }
 
     const data = Object.fromEntries(Object.keys(LIMITS).map((key) => [key, field(key)]));
     const tooLong = Object.entries(LIMITS).some(([key, max]) => data[key].length > max);
@@ -61,7 +64,10 @@ export default {
     try {
       const verify = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: check });
       const result = await verify.json();
-      if (!result.success) return reply(403, { ok: false, error: 'turnstile_failed' });
+      if (!result.success) {
+        console.error('turnstile_failed', JSON.stringify(result['error-codes'] || []));
+        return reply(403, { ok: false, error: 'turnstile_failed' });
+      }
     } catch {
       return reply(502, { ok: false, error: 'turnstile_unavailable' });
     }
@@ -99,8 +105,16 @@ export default {
           htmlContent,
         }),
       });
-      if (!sent.ok) return reply(502, { ok: false, error: 'send_failed' });
-    } catch {
+      if (!sent.ok) {
+        // Solo el código y el mensaje de Brevo; nunca los datos del formulario.
+        const detail = await sent.json().catch(() => ({}));
+        console.error('brevo_failed', sent.status, detail.code || '', detail.message || '');
+        return reply(502, { ok: false, error: 'send_failed' });
+      }
+      const accepted = await sent.json().catch(() => ({}));
+      console.log('brevo_accepted', sent.status, accepted.messageId || '');
+    } catch (err) {
+      console.error('brevo_unreachable', String(err));
       return reply(502, { ok: false, error: 'send_failed' });
     }
 
