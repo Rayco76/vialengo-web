@@ -1,8 +1,7 @@
 export const processSteps = [
-  { title: 'Nos cuentas qué necesitas', text: 'Revisamos tu web, redes, Google y atención al cliente. Escuchamos qué te falta y qué te está quitando tiempo.' },
-  { title: 'Acordamos un plan', text: 'Definimos los servicios, las prioridades, la frecuencia de trabajo y el presupuesto. También qué material y aprobaciones necesitamos de ti.' },
-  { title: 'Nos ponemos con ello', text: 'Preparamos o mejoramos lo que hayas contratado: web, contenidos, ficha de Google o atención por WhatsApp. Te acompañamos en la puesta en marcha.' },
-  { title: 'Seguimos contigo', text: 'Mantenemos al día las áreas acordadas y revisamos contigo el trabajo. Si aparece otra necesidad digital, valoramos cómo resolverla.' },
+  { title: 'Nos cuentas qué necesitas', text: 'Hablamos de tu negocio, de lo que ya tienes y de lo que te está quitando tiempo.' },
+  { title: 'Te preparamos una propuesta', text: 'Con los servicios, las prioridades y el presupuesto, adaptados a tu negocio y sin compromiso.' },
+  { title: 'Nos ponemos en marcha', text: 'Nos ocupamos de lo acordado y seguimos a tu lado para mantenerlo al día.' },
 ];
 
 // Growth Loop: se muestra en la Home y se describe en /ai.

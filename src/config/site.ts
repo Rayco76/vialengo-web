@@ -72,8 +72,8 @@ export function getFormMode(): FormMode {
 
 export const navLinks = [
   { label: 'Servicios', path: '/services/' },
-  { label: 'Sectores', path: '/#sectores' },
-  { label: 'Cómo funciona', path: '/#como-funciona' },
+  { label: 'Cómo trabajamos', path: '/#como-funciona' },
+  { label: 'Quién está detrás', path: '/#sobre-vialengo' },
   { label: 'Casos', path: '/cases/' },
   { label: 'FAQ', path: '/#faq' },
 ] as const;

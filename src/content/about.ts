@@ -24,10 +24,9 @@ export const trust = {
 export const founder = {
   name: 'Rayco Rivero González',
   role: 'Fundador de Vialengo',
-  title: 'Una colaboración cercana, no una plataforma impersonal',
+  title: 'Una persona de contacto',
   paragraphs: [
-    'Soy Rayco, fundador de Vialengo. Trabajo con cada negocio para ordenar su presencia digital, automatizar lo repetitivo y mantener el trato humano donde importa: la atención a tus clientes y las decisiones del negocio.',
-    'Mi objetivo no es llenar tus canales de herramientas o publicaciones sin sentido. Es construir un sistema sencillo, entendible y útil para que puedas centrarte en lo tuyo: atender bien.',
+    'Soy Rayco, fundador de Vialengo. Te atiendo desde la primera conversación y coordino el trabajo de tu negocio, para que sepas siempre a quién acudir y qué se está haciendo.',
   ],
   // Foto temporal (selfie) hasta tener la profesional: sustituir public/team/rayco.webp
   // (600×800, 3:4). Con src null se muestra un placeholder, nunca una foto ficticia.

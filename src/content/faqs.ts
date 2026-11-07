@@ -4,7 +4,7 @@ export const faqs: Faq[] = [
   {
     q: '¿Qué es Vialengo?',
     a: 'Un servicio que se encarga de la parte digital de tu negocio: web, redes sociales, Google Business, reseñas, WhatsApp y citas. Acordamos qué necesitas, lo ponemos en marcha y mantenemos al día las áreas contratadas, con un mismo contacto.',
-    home: true,
+    home: false,
   },
   {
     q: '¿Puedo empezar solo por la web o las redes?',
@@ -14,7 +14,7 @@ export const faqs: Faq[] = [
   {
     q: '¿Y si necesito otra solución digital?',
     a: 'La estudiamos contigo. Revisamos qué quieres resolver, si las herramientas que ya tienes sirven y qué desarrollo o conexión sería viable. Cada propuesta se valora y presupuesta antes de empezar.',
-    home: true,
+    home: false,
   },
   {
     q: '¿Para qué tipo de negocios es?',
@@ -24,16 +24,21 @@ export const faqs: Faq[] = [
   {
     q: '¿Sustituye a mi equipo?',
     a: 'No. Automatiza las tareas repetitivas y ordena las conversaciones para que el equipo dedique su tiempo a atender mejor. Siempre hay una persona que puede continuar la conversación.',
-    home: true,
+    home: false,
   },
   {
     q: '¿Tengo que cambiar las herramientas que ya uso?',
     a: 'No necesariamente. Primero se analiza lo que ya utilizas. Algunas conexiones, como Google Calendar, están disponibles; otras dependen del software que uses y se valoran caso por caso.',
-    home: true,
+    home: false,
   },
   {
     q: '¿Utilizáis inteligencia artificial?',
     a: 'Sí, con límites claros. El asistente de WhatsApp sigue reglas definidas con cada negocio. La IA se usa para preparar borradores, como respuestas a reseñas o publicaciones, que revisa y publica una persona. No gestiona la agenda ni responde sola a los clientes.',
+    home: true,
+  },
+  {
+    q: '¿Mis cuentas y perfiles siguen siendo míos?',
+    a: 'Sí. Tu negocio mantiene la propiedad de sus perfiles, cuentas y datos. Los accesos se conceden solo para el trabajo necesario y puedes revisarlos o retirarlos cuando quieras.',
     home: true,
   },
   {

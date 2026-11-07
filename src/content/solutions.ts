@@ -114,3 +114,36 @@ export const solutions: Solution[] = [
       'La IA no gestiona la agenda ni responde sola a los clientes: se usa para preparar borradores que revisa una persona.',
   },
 ];
+
+// Los cuatro servicios que se presentan en la portada (bloque «De qué nos encargamos»).
+// `image`: ruta en public/ cuando haya fotografía propia o con licencia; con null se muestra el icono.
+export const homeServices = [
+  {
+    title: 'Diseño y actualización web',
+    text: 'Creamos tu web desde cero o renovamos la que ya tienes para mostrar tu negocio y facilitar el contacto.',
+    icon: 'Globe',
+    link: 'presencia-digital',
+    image: null as string | null,
+  },
+  {
+    title: 'Gestión de redes sociales',
+    text: 'Planificamos y preparamos contenidos para mantener tus redes activas y coherentes con tu negocio.',
+    icon: 'Share2',
+    link: 'redes-sociales',
+    image: null as string | null,
+  },
+  {
+    title: 'Posicionamiento web (SEO)',
+    text: 'Mejoramos tu presencia en buscadores para facilitar que tus clientes potenciales te encuentren.',
+    icon: 'Search',
+    link: 'reputacion',
+    image: null as string | null,
+  },
+  {
+    title: 'Chatbots y automatización',
+    text: 'Automatizamos consultas y tareas habituales, por ejemplo mediante asistentes de WhatsApp, para ahorrar tiempo y organizar mejor la atención.',
+    icon: 'MessageCircle',
+    link: 'whatsapp-atencion',
+    image: null as string | null,
+  },
+] as const;
