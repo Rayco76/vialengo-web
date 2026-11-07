@@ -264,8 +264,11 @@ ul, ol { padding: 0; }
 /* Pie */
 footer { background: var(--ink); color: #fff; padding: 40px 0; }
 footer :focus-visible { outline-color: var(--green); }
-.footer-inner { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 28px; }
-.footer-inner p { font-size: 0.85rem; margin: 0; color: var(--on-dark); }
+.footer-inner { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 28px; }
+.footer-brand { display: flex; flex-direction: column; gap: 10px; }
+.footer-inner p, .footer-legal p { font-size: 0.85rem; margin: 0; color: var(--on-dark); }
+.footer-legal { margin-top: 28px; padding-top: 20px; border-top: 1px solid #355044; }
+.footer-legal p { font-size: 0.78rem; }
 .footer-inner nav { display: flex; gap: 20px; flex-wrap: wrap; justify-content: flex-end; }
 .footer-inner nav a { font-size: 0.85rem; color: var(--on-dark); text-decoration: none; }
 .footer-inner nav a:hover { color: #fff; text-decoration: underline; }
