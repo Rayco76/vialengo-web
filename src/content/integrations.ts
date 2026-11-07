@@ -18,7 +18,7 @@ export const integrations = {
     {
       name: 'Software de gestión o agenda del negocio',
       detail:
-        'Depende de que el programa ofrezca acceso técnico. Se valora en la auditoría y no está garantizado.',
+        'Depende de que el programa ofrezca acceso técnico. Se valora antes de empezar y no está garantizado.',
     },
     {
       name: 'Otros calendarios y herramientas',

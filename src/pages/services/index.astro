@@ -3,20 +3,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import { solutions } from '../../content/solutions';
-import { integrations } from '../../content/integrations';
-import { processSteps } from '../../content/process';
 import { serviceNodes } from '../../lib/jsonld';
 
 const description = 'Servicios de Vialengo para negocios locales: diseño y actualización web, gestión de redes sociales, Google Business Profile y chatbots y automatización por WhatsApp.';
-const groups = [
-  ['Disponibles', integrations.available],
-  ['Dependen del software del negocio', integrations.dependent],
-  ['En desarrollo', integrations.future],
-] as const;
 ---
 <BaseLayout title="Servicios" description={description} path="/services/" markdown="/services.md" schemaType="CollectionPage" jsonLd={serviceNodes()}>
   <main id="contenido">
-    <PageHeader eyebrow="Servicios" title="Lo que podemos hacer" highlight="por tu negocio." intro="Elige un servicio o combina varios. Te preparamos un presupuesto personalizado y sin compromiso." />
+    <PageHeader eyebrow="Servicios" title="Lo que podemos hacer" highlight="por tu negocio." intro="Elige un servicio o combina varios. Te enviamos un presupuesto personalizado y sin compromiso." />
 
     <div class="container service-index">
       <nav aria-label="Servicios"><ul>{solutions.map((s) => <li><a href={`#${s.id}`}>{s.title}</a></li>)}</ul></nav>
@@ -38,30 +31,6 @@ const groups = [
         </div>
       </section>
     ))}
-
-    <section class="section integrations-section" id="integraciones" aria-labelledby="integraciones-title">
-      <div class="container">
-        <p class="eyebrow">Agenda e integraciones</p>
-        <h2 id="integraciones-title">Qué se conecta hoy y qué no.</h2>
-        <p class="section-intro">No hay una integración universal. Esto es lo que ofrecemos, separado por estado.</p>
-        <div class="integration-groups">
-          {groups.map(([title, items]) => (
-            <div>
-              <h3>{title}</h3>
-              <ul>{items.map((item) => <li><strong>{item.name}</strong><span>{item.detail}</span></li>)}</ul>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <section class="section workflow-section" id="proceso" aria-labelledby="proceso-title">
-      <div class="container">
-        <p class="eyebrow">Proceso de trabajo</p>
-        <h2 id="proceso-title">Cómo trabajamos contigo.</h2>
-        <ol class="steps">{processSteps.map((step, i) => <li><span>{i + 1}</span><div><h3>{step.title}</h3><p>{step.text}</p></div></li>)}</ol>
-      </div>
-    </section>
 
     <CtaBand />
   </main>

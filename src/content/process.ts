@@ -1,6 +1,6 @@
 export const processSteps = [
   { title: 'Nos cuentas qué necesitas', text: 'Hablamos de tu negocio, de lo que ya tienes y de lo que te está quitando tiempo.' },
-  { title: 'Te preparamos una propuesta', text: 'Con los servicios, las prioridades y el presupuesto, adaptados a tu negocio y sin compromiso.' },
+  { title: 'Recibes una propuesta', text: 'Con los servicios, las prioridades y el presupuesto, adaptados a tu negocio y sin compromiso.' },
   { title: 'Nos ponemos en marcha', text: 'Nos ocupamos de lo acordado y seguimos a tu lado para mantenerlo al día.' },
 ];
 

@@ -8,7 +8,7 @@ import { href } from '../lib/url';
   <h2 id="solutions-title">La parte digital tiene muchas piezas.<br />Te ayudamos a que encajen.</h2>
   <p class="section-intro">Definimos contigo qué necesita tu negocio, lo ponemos en marcha y lo mantenemos al día.</p>
   <ul class="service-list">
-    {solutions.map((s) => (
+    {solutions.map((s, i) => (
       <li>
         <div class="service-visual">
           {s.image ? <img src={href(s.image)} alt="" width="320" height="320" loading="lazy" decoding="async" /> : <Icon name={s.icon} size={40} />}
@@ -16,7 +16,7 @@ import { href } from '../lib/url';
         <div>
           <h3>{s.title}</h3>
           <p>{s.short}</p>
-          <a href={href(`/services/#${s.id}`)} aria-label={`Más información sobre ${s.title}`}>Más información <Icon name="ArrowRight" size={15} /></a>
+          <a href={href(i === 0 ? "/services/" : `/services/#${s.id}`)} aria-label={`Más información sobre ${s.title}`}>Más información <Icon name="ArrowRight" size={15} /></a>
         </div>
       </li>
     ))}

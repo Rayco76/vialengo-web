@@ -29,7 +29,7 @@ export const faqs: Faq[] = [
   {
     q: '¿Tengo que cambiar las herramientas que ya uso?',
     a: 'No necesariamente. Primero se analiza lo que ya utilizas. Algunas conexiones, como Google Calendar, están disponibles; otras dependen del software que uses y se valoran caso por caso.',
-    home: false,
+    home: true,
   },
   {
     q: '¿Utilizáis inteligencia artificial?',
@@ -44,12 +44,12 @@ export const faqs: Faq[] = [
   {
     q: '¿Cuánto cuesta?',
     a: 'Depende de los servicios y del tamaño del negocio, y por ahora no publicamos precios. La primera conversación sirve para definir el alcance y, después, el presupuesto.',
-    home: true,
+    home: false,
   },
   {
     q: '¿Dónde trabajáis?',
     a: 'Trabajamos en remoto para negocios en España. No tenemos oficina abierta al público.',
-    home: true,
+    home: false,
   },
   {
     q: '¿Qué datos pedís en el formulario?',

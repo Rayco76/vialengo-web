@@ -75,7 +75,6 @@ export function getFormMode(): FormMode {
 export const navLinks = [
   // Cada enlace lleva a la sección de la portada con la misma etiqueta.
   { label: 'Servicios', path: '/#servicios' },
-  { label: 'A medida', path: '/#a-medida' },
   { label: 'Cómo trabajamos', path: '/#como-trabajamos' },
   { label: 'FAQ', path: '/#faq' },
 ] as const;
