@@ -149,6 +149,28 @@ ul, ol { padding: 0; }
 .service-list li { display: grid; grid-template-columns: 132px 1fr; gap: 24px; align-items: center; padding: 28px 0; border-top: 1px solid var(--line); }
 .service-visual { width: 132px; aspect-ratio: 1; border-radius: var(--r-lg); background: var(--mint); color: var(--green-text); display: grid; place-items: center; overflow: hidden; }
 .service-visual img { width: 100%; height: 100%; object-fit: cover; }
+/* Capturas vectoriales de los servicios (components/ServiceArt.astro). */
+.service-art { width: 100%; height: 100%; display: block; }
+.service-art .sa-card { fill: var(--white); filter: drop-shadow(0 4px 10px rgba(16, 35, 27, 0.1)); }
+.service-art .sa-bar { fill: #f1f5f2; }
+.service-art .sa-dot { fill: var(--line); }
+.service-art .sa-ink { fill: var(--ink); opacity: 0.85; }
+.service-art .sa-line { fill: var(--line); }
+.service-art .sa-mint { fill: var(--mint); }
+.service-art .sa-sand { fill: #efe9df; }
+.service-art .sa-green { fill: var(--green); }
+.service-art .sa-green-soft { fill: #bfe9d0; }
+.service-art .sa-green-line { fill: #8fd6ad; }
+.service-art .sa-sun { fill: #ffffff; opacity: 0.9; }
+.service-art .sa-white { fill: var(--white); }
+.service-art .sa-street { stroke: #d6e9dd; stroke-width: 3; fill: none; }
+.service-art .sa-street-main { stroke: var(--white); stroke-width: 5; fill: none; }
+.service-art .sa-star { fill: var(--green); }
+.service-art .sa-outline { fill: none; stroke: var(--green); stroke-width: 1.5; }
+.service-art .sa-bubble { fill: #f1f5f2; }
+.service-art .sa-appt { fill: var(--white); stroke: var(--green); stroke-width: 1.5; }
+.service-art .sa-cal { fill: var(--mint); }
+.service-art .sa-check { fill: none; stroke: var(--white); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .service-list h3 { font-size: 1.2rem; }
 .service-list p { margin-bottom: 10px; }
 .service-list a { display: inline-flex; align-items: center; gap: 6px; font-size: 0.86rem; font-weight: 600; text-decoration: none; color: var(--green-text); }

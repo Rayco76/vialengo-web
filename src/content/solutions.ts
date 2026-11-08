@@ -13,7 +13,8 @@ export type Solution = {
   includes: string[];
   /** Limitaciones o dependencias; se muestran siempre que existan. */
   depends?: string;
-  /** Ruta en public/ cuando haya fotografía propia o con licencia; con null se muestra el icono. */
+  /** Foto opcional en public/. Con null se muestra la captura vectorial de components/ServiceArt.astro.
+   *  Hay fotos en reserva, generadas con IA, en ClinicOS_Work/Web_Vialengo/Imagenes_Servicios. */
   image: string | null;
 };
 

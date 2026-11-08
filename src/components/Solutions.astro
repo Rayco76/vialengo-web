@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import ServiceArt from './ServiceArt.astro';
 import { solutions } from '../content/solutions';
 import { href } from '../lib/url';
 ---
@@ -11,7 +12,7 @@ import { href } from '../lib/url';
     {solutions.map((s, i) => (
       <li>
         <div class="service-visual">
-          {s.image ? <img src={href(s.image)} alt="" width="320" height="320" loading="lazy" decoding="async" /> : <Icon name={s.icon} size={40} />}
+          {s.image ? <img src={href(s.image)} alt="" width="320" height="320" loading="lazy" decoding="async" /> : <ServiceArt id={s.id} />}
         </div>
         <div>
           <h3>{s.title}</h3>
