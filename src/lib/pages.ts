@@ -2,8 +2,7 @@ import { cases } from '../content/cases';
 import { verticalPages } from '../content/verticals';
 
 // Páginas públicas indexables: alimentan sitemap.xml y llms.txt.
-// /tools y /resources existen pero no están aquí a propósito (todavía sin contenido propio).
-// /privacidad y /aviso-legal tampoco: llevan noindex para que el NIF y el domicilio del
+// /privacidad, /aviso-legal y /condiciones tampoco: llevan noindex para que el NIF y el domicilio del
 // titular no aparezcan en buscadores; siguen enlazadas desde el pie, como exige la LSSI.
 export type PageEntry = { path: string; title: string; description: string };
 

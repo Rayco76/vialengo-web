@@ -30,9 +30,11 @@ export const siteConfig = {
     phone: null as string | null,
   },
 
-  // PENDIENTE: perfiles oficiales. Ejemplo: { name: 'LinkedIn', url: 'https://…' }.
+  // Perfiles oficiales. Ejemplo: { name: 'LinkedIn', url: 'https://…' }.
   // Se publican como `sameAs` en los datos estructurados solo si hay alguno.
-  social: [] as { name: string; url: string }[],
+  social: [
+    { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61596607684238' },
+  ] as { name: string; url: string }[],
 
   // Datos del titular para Aviso legal y Política de privacidad (LSSI-CE y RGPD).
   // Datos confirmados en ClinicOS_Work/Legal. `complete` se calcula solo.

@@ -12,7 +12,9 @@ import { href } from '../lib/url';
       <a href={href('/ai/')}>Vialengo para IA</a>
       <a href={href('/privacidad/')}>Privacidad</a>
       <a href={href('/aviso-legal/')}>Aviso legal</a>
+      <a href={href('/condiciones/')}>Condiciones</a>
       <a href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a>
+      {siteConfig.social.map((s) => <a href={s.url} rel="me noopener" target="_blank">{s.name}</a>)}
     </nav>
   </div>
   <div class="container footer-legal">

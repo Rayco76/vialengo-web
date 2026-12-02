@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LegalPage from '../components/LegalPage.astro';
+import { siteConfig } from '../config/site';
+import { href } from '../lib/url';
+---
+<BaseLayout title="Condiciones generales de contratación" description="Condiciones generales que regulan la contratación de los servicios de Vialengo." path="/condiciones/" noindex>
+  <main id="contenido">
+    <LegalPage title="Condiciones generales de contratación" intro="Condiciones que se aplican a la contratación de los servicios de Vialengo.">
+      <p><strong>Última actualización: 2 de diciembre de 2026</strong></p>
+      <p>Los datos del titular indicados arriba corresponden al prestador de los servicios (en adelante, «Vialengo»). Quien contrata los servicios se denomina en adelante «el cliente».</p>
+
+      <section aria-labelledby="ambito">
+        <h2 id="ambito">1. Ámbito de aplicación</h2>
+        <p>Estas condiciones regulan la contratación de los servicios de Vialengo por profesionales y empresas que actúan en el marco de su actividad empresarial o profesional. No están dirigidas a personas consumidoras.</p>
+        <p>Al contratar, el cliente declara haber leído y aceptado estas condiciones.</p>
+      </section>
+
+      <section aria-labelledby="objeto">
+        <h2 id="objeto">2. Objeto y servicios</h2>
+        <p>Vialengo presta, entre otros, los siguientes servicios:</p>
+        <ul>
+          <li>Diseño y desarrollo web.</li>
+          <li>Gestión de redes sociales.</li>
+          <li>Gestión de Google Business Profile, incluidos el seguimiento de las reseñas y la preparación de sus respuestas.</li>
+          <li>Chatbots y automatización de la atención, incluida la recogida de solicitudes de cita.</li>
+        </ul>
+        <p>El alcance concreto de cada servicio se fija en la propuesta o en el contrato particular aceptado por el cliente.</p>
+      </section>
+
+      <section aria-labelledby="prevalencia">
+        <h2 id="prevalencia">3. Prevalencia</h2>
+        <p>Lo pactado en la propuesta o en el contrato particular prevalece sobre estas condiciones generales. En lo que no regulen, se aplican estas condiciones.</p>
+      </section>
+
+      <section aria-labelledby="precio">
+        <h2 id="precio">4. Precio</h2>
+        <p>El precio de los servicios es el que figura en la propuesta aceptada. Puede incluir una cuota de alta por servicio y una cuota mensual.</p>
+        <p>Los precios no incluyen el IVA, que se añade al tipo vigente (actualmente, el 21 %).</p>
+      </section>
+
+      <section aria-labelledby="pago">
+        <h2 id="pago">5. Forma de pago</h2>
+        <p>La cuota mensual se paga por adelantado, mediante domiciliación bancaria SEPA o con tarjeta, a través de la plataforma de pagos Stripe.</p>
+        <p>Al contratar, el cliente autoriza a Vialengo a realizar los cargos recurrentes que correspondan según la propuesta aceptada, mientras el contrato siga vigente.</p>
+      </section>
+
+      <section aria-labelledby="impago">
+        <h2 id="impago">6. Impago</h2>
+        <p>Si un cobro no se puede realizar, Vialengo avisará al cliente y volverá a intentarlo.</p>
+        <p>Si pasan 15 días naturales sin que se haya pagado, Vialengo podrá suspender el servicio, avisando antes al cliente. El servicio se reanudará cuando se regularice el pago.</p>
+        <p>Si pasan 30 días naturales sin que se haya pagado, Vialengo podrá resolver el contrato y reclamar las cantidades pendientes.</p>
+      </section>
+
+      <section aria-labelledby="duracion">
+        <h2 id="duracion">7. Duración y baja</h2>
+        <p>El contrato es mensual y se renueva automáticamente cada mes, salvo que alguna de las partes lo dé por terminado.</p>
+        <p>La permanencia y el preaviso para darse de baja son los que establezca la propuesta o el contrato particular.</p>
+        <p>Si el cliente se da de baja a mitad de mes, no se devuelve la parte proporcional de la cuota de ese mes.</p>
+      </section>
+
+      <section aria-labelledby="obligaciones">
+        <h2 id="obligaciones">8. Obligaciones del cliente</h2>
+        <p>El cliente debe facilitar a tiempo los accesos, los materiales y las aprobaciones que sean necesarios para prestar el servicio. Los retrasos causados por la falta de estos elementos no son imputables a Vialengo.</p>
+        <p>El cliente garantiza que tiene los derechos y las autorizaciones necesarios sobre los materiales que entrega, incluidas las imágenes de personas que aparezcan en ellos.</p>
+      </section>
+
+      {/* PENDIENTE: Ray debe decidir la cláusula de propiedad intelectual.
+          Base posible: cláusula 10 del borrador de contrato de Clinic001
+          (contenidos del cliente; Vialengo conserva herramientas, plantillas y métodos). */}
+      <section aria-labelledby="cuentas">
+        <h2 id="cuentas">9. Cuentas y perfiles</h2>
+        <p>Las cuentas y los perfiles del cliente (por ejemplo, redes sociales, Google Business Profile, dominio o web) son propiedad del cliente.</p>
+      </section>
+
+      <section aria-labelledby="datos">
+        <h2 id="datos">10. Protección de datos</h2>
+        <p>El tratamiento de datos personales se explica en la <a href={href('/privacidad/')}>política de privacidad</a>.</p>
+        <p>Cuando, para prestar el servicio, Vialengo trate datos personales por cuenta del cliente, las partes firmarán el correspondiente contrato de encargo del tratamiento.</p>
+      </section>
+
+      <section aria-labelledby="responsabilidad">
+        <h2 id="responsabilidad">11. Responsabilidad</h2>
+        <p>Vialengo presta sus servicios con la diligencia profesional debida, pero no garantiza resultados comerciales concretos.</p>
+        <p>Vialengo no responde de las interrupciones, los cambios ni los fallos de plataformas de terceros, como Meta, Google, WhatsApp o Stripe, ni de las decisiones que estas tomen sobre las cuentas del cliente.</p>
+        <p>Estas condiciones no excluyen ni limitan las responsabilidades que no puedan excluirse o limitarse conforme a la legislación aplicable.</p>
+      </section>
+
+      <section aria-labelledby="modificaciones">
+        <h2 id="modificaciones">12. Modificaciones</h2>
+        <p>Vialengo puede modificar estas condiciones. Avisará a los clientes con antelación suficiente antes de que los cambios se apliquen. La versión vigente estará siempre publicada en esta página.</p>
+      </section>
+
+      <section aria-labelledby="ley">
+        <h2 id="ley">13. Ley aplicable</h2>
+        <p>Estas condiciones se rigen por la legislación española. Cualquier controversia se someterá a los juzgados y tribunales competentes conforme a la normativa aplicable.</p>
+        <p>Para cualquier consulta sobre estas condiciones, puedes escribir a <a href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a>.</p>
+      </section>
+    </LegalPage>
+  </main>
+</BaseLayout>
